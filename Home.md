@@ -30,9 +30,9 @@ If only ViolinColor or ScatterColor is provided, it sets the other to the same v
 * BoxOn             - logical to turn box-plots on/off (default = 0)
 
  ---------------------------- OUTPUT ----------------------------
- h   - figure handle to change more stuff
- u   - parameter from kernel density estimate
- med - median value for each distribution
+ * h   - figure handle to change more stuff
+ * u   - parameter from kernel density estimate
+ * med - median value for each distribution
 
 
 ***
