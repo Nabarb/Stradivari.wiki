@@ -25,20 +25,14 @@ If only ViolinColor or ScatterColor is provided, it sets the other to the same v
 * Vertical          - 1 or zero. Plot clouds vertically or horizzontally
 * LineWidth         - scalar value to set global line width of clouds contour (default = 2)
 * Normalization     - 'max' or 'area'. Normalization method. The default is 'area' and it ensures that the total area of the half-violin is unitary. By selecting 'max', all the violins will have the same height. this is sometimes useful for qualitative assessments.
-* Coupled           - Matrix. determines which rows of X to couple in a full violin. Row numbers along its first dimension get Coupled  Ex:
-```matlab
-                       X = rand(5,20); 
-                       ind = [1 3 nan;...
-                              2 4 5]
-                       stradivari(X,'Coupled',ind);
-```
-This results in something like this, where rows 1,2 and 3,4 are joined together in a full violin, and 5 is alone in a semiviolin. See below for other examples.
-
-![immagine](https://user-images.githubusercontent.com/23075957/177752670-47ef9b81-1311-48aa-8fdb-94856ba009d8.png)
-
-
+* Coupled           - Matrix. determines which rows of X to couple in a full violin. Row numbers along its first dimension get coupled. See below for examples.
 * GridOn            - 1 or zero. Plots small markers on the side corresponding to the median value of each distribution
 * BoxOn             - logical to turn box-plots on/off (default = 0)
+
+ ---------------------------- OUTPUT ----------------------------
+ h   - figure handle to change more stuff
+ u   - parameter from kernel density estimate
+ med - median value for each distribution
 
 
 ***
